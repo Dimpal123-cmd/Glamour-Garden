@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../../.flowbite-react/class-list.json";
+@import 'flowbite';
+
+.first {
+  position: sticky;
+  top: 0;
+  z-index: 30; 
+  height: 90vh;
+  will-change: transform;
+}
+
+.second {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  height: 100vh;/* or whatever background */
+}
+
+.third {
+  position: sticky;
+  top: 0;
+  z-index: 40; /* highest to cover second */
+  height: 100vh;
+  margin-top: 100vh;
+}
